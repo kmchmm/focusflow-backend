@@ -14,6 +14,11 @@ let tasks = [
 ];
 let nextId = 1; // for new tasks
 
+
+app.get("/", (req, res) => {
+  res.send("FocusFlow backend is running 🚀");
+});
+
 // Get all tasks
 app.get("/tasks", (req, res) => {
   res.json(tasks);
