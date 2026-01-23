@@ -8,13 +8,14 @@ const PORT = process.env.PORT || 8080;
 app.use(
   cors({
     origin: [
-      "https://focusflow-frontendabc-9293i2y2c.vercel.app", // Vercel frontend
-      "http://localhost:5173", // Local dev
+      "https://focusflow-frontend-5vczhx8yd-kimmiculobofficial-4984s-projects.vercel.app",
+      "http://localhost:5173"
     ],
-    methods: ["GET", "POST", "PUT"], // allowed HTTP methods
+    methods: ["GET", "POST", "PUT"],
     credentials: true,
   })
 );
+
 
 app.use(express.json());
 
