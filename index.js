@@ -5,8 +5,13 @@ const app = express();
 const PORT = process.env.PORT || 8080;
 
 
-app.use(cors());
-app.use(express.json());
+app.use(cors({
+  origin: [
+    "https://focusflow-frontendabc-9293i2y2c.vercel.app", // Vercel frontend URL
+    "http://localhost:5173" // local dev
+  ]
+  
+}));app.use(express.json());
 
 // In-memory tasks storage
 let tasks = [
